@@ -8,7 +8,7 @@ Pulse is published by DFN Development S.R.L.
 
 ## What stays on your PC
 
-To do its job, Pulse reads information about your computer: usage of processor, graphics card, memory, disk and network, sensors, running programs, programs that start with Windows, installed Steam games, and the size of temporary files. This information is shown on screen and is never sent anywhere.
+To do its job, Pulse reads information about your computer: your Windows user name (only to greet you), usage of processor, graphics card, memory, disk and network, sensors, running programs, programs that start with Windows, installed Steam games, and the size of temporary files. This information is shown on screen and is never sent anywhere.
 
 Pulse saves two things on your PC:
 
